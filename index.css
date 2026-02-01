@@ -1,0 +1,128 @@
+*{
+    padding: 0%;
+    margin: 0;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+   min-height: 100vh;
+        background-color: #161616;
+
+}
+#content{
+    gap: 3rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 20rem;
+    height: 27rem;
+    margin:3rem auto;
+    background-color: #202020;
+    border-radius: 3rem;
+    border: #FFDC5A 1px solid;
+                overflow: hidden;
+
+}
+#cronometro-timer{
+    border: #FFDC5A 1px solid;
+    color:#FFDC5A;
+    font-weight: 500;
+    font-size: 1.6rem;
+    background-color: #ffffff0c;
+    padding: 0.9rem;
+    border-radius: 1.5rem;
+    width: 9rem;
+    text-align: center;
+
+}
+#divisor{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   font-size: 1.2rem;
+   font-weight: 900;
+    height: 4rem;
+    width: 100%;
+    color:#0b0b0b;
+    background-color: #FFDC5A;
+   
+}
+#divisor p{
+    justify-content: center;
+}
+
+#a{
+    text-align: center;
+    background-color:#2a2a2a;
+padding: 1rem;
+width: 8rem;
+border-radius: 2rem;
+     color: #ffdb5a89;
+    font-weight: 900;
+    cursor: pointer;
+    font-size: 0.9rem;
+    margin-top: -1rem;
+                border: rgba(21, 21, 21, 0.722) 1px  solid;
+
+
+}
+#a:hover{
+    background-color:#363535;
+     color: #ffdb5aed;
+
+            border: #ffdb5aed 1px  solid;
+
+
+}
+#menu{
+
+    display: flex;
+    text-align: center;
+    gap: 0.4rem;
+
+
+    
+}
+#menu p{
+    
+    color: #161616;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+background-color:#FFDC5A;
+padding: 0.6rem;
+width: 4.5rem;
+border-radius: 2rem;
+margin-top: 4rem;
+border: #0b0b0bb7 1px  solid;
+
+}
+#menu p:hover{
+background-color:#ffcf22d5;
+transition: 1000ms;
+
+
+}
+#contentHistorico{
+    display: none;
+    color: aliceblue;
+    margin: auto;
+    padding: 1rem;
+    background-color: #323232;
+    border: #FFDC5A 1px  solid;
+
+width: 13em;
+    height: 27rem;
+        text-align: center;
+        border-radius: 2.5rem;
+        margin-bottom: 1.5rem;
+        margin-top: 1rem;
+
+}
+#contentHistorico ul li{
+    list-style-type: none;
+    margin-top: 0.5rem;
+}
